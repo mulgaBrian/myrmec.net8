@@ -156,6 +156,7 @@ namespace Myrmec.net8.Mime
           { "exe", "application/octet-stream" },
           { "f77", "text/plain" },
           { "f90", "text/plain" },
+          { "fcstd", "application/x-extension-fcstd" },
           { "fdf", "application/vnd.fdf" },
           { "fif", "image/fif" },
           { "flac", "audio/x-flac" },
